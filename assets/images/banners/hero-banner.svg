@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="600" fill="url(#bg)"/>
+  <rect x="200" y="200" width="1000" height="200" rx="80" fill="#e94560" opacity="0.8"/>
+  <rect x="250" y="250" width="300" height="60" rx="10" fill="#16213e"/>
+  <rect x="450" y="240" width="500" height="50" rx="8" fill="#fff" opacity="0.9"/>
+  <circle cx="380" cy="370" r="40" fill="#333"/>
+  <circle cx="880" cy="370" r="40" fill="#333"/>
+  <rect x="350" y="290" width="220" height="12" rx="4" fill="#fff" opacity="0.5"/>
+  <rect x="720" y="290" width="220" height="12" rx="4" fill="#fff" opacity="0.5"/>
+  <text x="720" y="480" text-anchor="middle" fill="#fff" font-size="40" font-weight="bold" font-family="Arial">Drive Your Dream Car</text>
+  <text x="720" y="530" text-anchor="middle" fill="#fff" font-size="20" opacity="0.8" font-family="Arial">Premium car rental services at unbeatable prices</text>
+</svg>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cars - RentalCars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav id="navbar" class="sticky" style="background:var(--bg);box-shadow:0 2px 20px rgba(0,0,0,0.1);">
+    <div class="nav-container">
+        <a href="../index.html" class="logo"><i class="fas fa-car"></i><h2 style="color:var(--text);">RentalCars</h2></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html" class="active">Cars</a></li>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="../index.html#testimonials">Testimonials</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button id="dark-mode-toggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+</nav>
+
+<section class="section" style="padding-top:120px;">
+    <div class="container">
+        <div class="section-header scroll-animate">
+            <h2>Our Car Fleet</h2>
+            <p>Browse our complete collection of premium vehicles</p>
+        </div>
+
+        <div class="search-filter scroll-animate">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search by car name, brand, or category...">
+            </div>
+            <div class="filters">
+                <select id="filter-brand"><option value="">All Brands</option></select>
+                <select id="filter-category"><option value="">All Categories</option><option value="SUV">SUV</option><option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option><option value="Luxury">Luxury</option><option value="Sports">Sports</option><option value="Electric">Electric</option></select>
+                <select id="filter-fuel"><option value="">All Fuel Types</option><option value="Petrol">Petrol</option><option value="Diesel">Diesel</option><option value="Electric">Electric</option><option value="Hybrid">Hybrid</option></select>
+                <select id="filter-transmission"><option value="">All Transmissions</option><option value="Automatic">Automatic</option><option value="Manual">Manual</option></select>
+                <div class="price-filter">
+                    <label>Price: $<span id="price-value">50</span>+</label>
+                    <input type="range" id="price-range" min="20" max="500" value="50">
+                </div>
+            </div>
+        </div>
+
+        <div class="car-grid" id="car-grid"></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo"><i class="fas fa-car"></i><h3>RentalCars</h3></div>
+                <p>Your premium car rental partner. Experience the joy of driving with our top-quality fleet.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="../index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="../index.html#services">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul><li><a href="#">Self Drive</a></li><li><a href="#">Chauffeur Drive</a></li><li><a href="#">Airport Transfer</a></li><li><a href="#">Corporate Rental</a></li><li><a href="#">Long Term Rental</a></li><li><a href="#">Wedding Cars</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul><li><a href="#">SUV</a></li><li><a href="#">Sedan</a></li><li><a href="#">Sports Car</a></li><li><a href="#">Luxury</a></li><li><a href="#">Electric</a></li><li><a href="#">Hatchback</a></li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 RentalCars. All Rights Reserved.</p></div>
+    </div>
+</footer>
+
+<div id="toast-container"></div>
+<div id="car-modal" class="modal">
+    <div class="modal-content modal-lg">
+        <span class="modal-close">&times;</span>
+        <div class="car-detail-content" id="car-detail-content"></div>
+    </div>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>

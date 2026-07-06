@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - RentalCars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav id="navbar" class="sticky" style="background:var(--bg);box-shadow:0 2px 20px rgba(0,0,0,0.1);">
+    <div class="nav-container">
+        <a href="../index.html" class="logo"><i class="fas fa-car"></i><h2 style="color:var(--text);">RentalCars</h2></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="cars.html">Cars</a></li>
+            <li><a href="../index.html#services">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="../index.html#testimonials">Testimonials</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button id="dark-mode-toggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+</nav>
+
+<section class="section" style="padding-top:120px;">
+    <div class="container">
+        <div class="section-header scroll-animate">
+            <h2>Book Your Car</h2>
+            <p>Fill in the details and get ready to drive</p>
+        </div>
+        <div class="booking-wrapper scroll-animate">
+            <form id="booking-form">
+                <div class="form-row">
+                    <div class="form-group"><label>Full Name</label><input type="text" id="cust-name" required placeholder="John Doe"></div>
+                    <div class="form-group"><label>Email</label><input type="email" id="cust-email" required placeholder="john@example.com"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Phone</label><input type="tel" id="cust-phone" required placeholder="+1 234 567 890"></div>
+                    <div class="form-group"><label>Pickup Location</label><input type="text" id="pickup-location" required placeholder="City or Airport"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Pickup Date</label><input type="date" id="pickup-date" required></div>
+                    <div class="form-group"><label>Pickup Time</label><input type="time" id="pickup-time" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Return Date</label><input type="date" id="return-date" required></div>
+                    <div class="form-group"><label>Return Time</label><input type="time" id="return-time" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Select Car</label><select id="booking-car" required><option value="">Choose a car...</option></select></div>
+                    <div class="form-group"><label>Additional Requests</label><textarea id="additional-requests" rows="2" placeholder="Any special requests..."></textarea></div>
+                </div>
+                <div class="price-calculator" id="price-calculator">
+                    <h3>Price Calculator</h3>
+                    <div class="calc-row"><span>Rental Days:</span><span id="calc-days">0</span></div>
+                    <div class="calc-row"><span>Price Per Day:</span><span>$<span id="calc-per-day">0</span></span></div>
+                    <div class="calc-row"><span>Subtotal:</span><span>$<span id="calc-subtotal">0</span></span></div>
+                    <div class="calc-row"><span>Insurance (10%):</span><span>$<span id="calc-insurance">0</span></span></div>
+                    <div class="calc-row"><span>Taxes (8%):</span><span>$<span id="calc-tax">0</span></span></div>
+                    <div class="calc-row"><span>Discount:</span><span>-$<span id="calc-discount">0</span></span></div>
+                    <div class="calc-row total"><span>Total Amount:</span><span>$<span id="calc-total">0</span></span></div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Booking <i class="fas fa-check-circle"></i></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo"><i class="fas fa-car"></i><h3>RentalCars</h3></div>
+                <p>Your premium car rental partner. Experience the joy of driving with our top-quality fleet.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="../index.html">Home</a></li><li><a href="cars.html">Cars</a></li><li><a href="../index.html#services">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul><li><a href="#">Self Drive</a></li><li><a href="#">Chauffeur Drive</a></li><li><a href="#">Airport Transfer</a></li><li><a href="#">Corporate Rental</a></li><li><a href="#">Long Term Rental</a></li><li><a href="#">Wedding Cars</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul><li><a href="#">SUV</a></li><li><a href="#">Sedan</a></li><li><a href="#">Sports Car</a></li><li><a href="#">Luxury</a></li><li><a href="#">Electric</a></li><li><a href="#">Hatchback</a></li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 RentalCars. All Rights Reserved.</p></div>
+    </div>
+</footer>
+
+<div id="toast-container"></div>
+<div id="booking-modal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+            <i class="fas fa-check-circle" style="font-size:64px;color:#27ae60;"></i>
+            <h2>Booking Confirmed!</h2>
+            <p>Your car has been booked successfully.</p>
+            <div id="booking-summary"></div>
+        </div>
+    </div>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>
